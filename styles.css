@@ -663,10 +663,10 @@ section {
   color: #8BAFC5;
 }
 
-/* Parallax */
+/* Parallax - Fixed: overflow hidden keeps backgrounds within their sections */
 .with-parallax {
   position: relative;
-  /* NO overflow:hidden here — clipping kills the translateY scroll effect */
+  overflow: hidden;  /* Prevents parallax backgrounds from bleeding into adjacent sections */
 }
 
 .parallax-bg {
