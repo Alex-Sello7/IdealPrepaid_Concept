@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ideal Prepaid — Africa's Leading Prepaid Meter Provider. Electricity, Water & Gas sub-metering solutions for landlords, property managers and municipalities.">
+  <title>Ideal Prepaid | Africa's Leading Prepaid Meter Provider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">ideal<span class="logo-accent">prepaid</span></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#services">Meters</a></li>
+        <li><a href="#plans">Pricing</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#recharge">Recharge</a></li>
+        <li><a href="#contractors">Contractors</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:0861143325" class="nav-phone">📞 086 11 43325</a>
+        <a href="#contact" class="btn-primary btn-small">Get a Meter</a>
+        <button class="mobile-toggle" id="mobileToggle">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Dark) -->
+  <section id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">⭐ Africa’s Leading Sub-Metering Solution</div>
+        <h1>Prepaid Meters for <span class="text-orange">Electricity · Water · Gas</span></h1>
+        <p class="hero-description">No outstanding debts. No collection hassles. A complete turnkey solution for landlords, property managers & municipalities.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary">⚡ Get a Free Meter</a>
+          <a href="#how-it-works" class="btn-outline">See How It Works →</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="stat-number">9.3</span><span class="stat-label">HelloPeter Rating</span></div>
+          <div><span class="stat-number">1000s</span><span class="stat-label">Installations</span></div>
+          <div><span class="stat-number">24/7</span><span class="stat-label">Support till 10pm</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="meter-card">
+          <div class="card-header"><span>Current Balance</span><span class="live-badge">● Live</span></div>
+          <div class="balance">R<span id="balanceValue">248</span>.50</div>
+          <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+          <div class="usage-row"><span>Electricity · Unit 4B</span><span>65% remaining</span></div>
+          <div class="meter-stats">
+            <div class="meter-stat"><span>⚡</span><div><strong>1,240 kWh</strong><small>This month</small></div></div>
+            <div class="meter-stat"><span>💧</span><div><strong>18.4 kL</strong><small>This month</small></div></div>
+          </div>
+          <a href="#recharge" class="btn-recharge">Recharge Now →</a>
+          <div class="trust-badge">★★★★★ 9.3 / 10 TRUSTINDEX</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">▼ Scroll</div>
+  </section>
+
+  <!-- Marquee (Trust Signals) -->
+  <div class="marquee">
+    <div class="marquee-inner">
+      <div class="marquee-track">
+        <span>⚡ No Outstanding Debts</span><span class="sep">·</span>
+        <span>💧 No Collection Hassles</span><span class="sep">·</span>
+        <span>🔥 No Credit Problems</span><span class="sep">·</span>
+        <span>⚡ Auto Arrears Collection</span><span class="sep">·</span>
+        <span>💧 Easy Management</span><span class="sep">·</span>
+        <span>⚡ Zero Administration</span><span class="sep">·</span>
+        <span>🔥 Risk &amp; Hassle Free</span><span class="sep">·</span>
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        <span>⚡ No Outstanding Debts</span><span class="sep">·</span>
+        <span>💧 No Collection Hassles</span><span class="sep">·</span>
+        <span>🔥 No Credit Problems</span><span class="sep">·</span>
+        <span>⚡ Auto Arrears Collection</span><span class="sep">·</span>
+        <span>💧 Easy Management</span><span class="sep">·</span>
+        <span>⚡ Zero Administration</span><span class="sep">·</span>
+        <span>🔥 Risk &amp; Hassle Free</span><span class="sep">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- How It Works (Light) -->
+  <section id="how-it-works" class="section-light">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Simple Process</div>
+        <h2>How It <span class="text-orange">Works</span></h2>
+        <p class="section-subhead">From installation to recharge — a seamless turnkey experience.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card"><div class="step-number">01</div><div class="step-icon">📋</div><h3>Contact Us</h3><p>Tell us about your property — we design a tailored solution.</p></div>
+        <div class="step-card"><div class="step-number">02</div><div class="step-icon">🔧</div><h3>Installation</h3><p>Certified technicians handle full setup & testing.</p></div>
+        <div class="step-card"><div class="step-number">03</div><div class="step-icon">📱</div><h3>Recharge Easily</h3><p>Shell, PnP, BP, Checkers, SnapScan, Zapper.</p></div>
+        <div class="step-card"><div class="step-number">04</div><div class="step-icon">💰</div><h3>Fee Settlement</h3><p>We manage collections — no chasing tenants.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits (Dark) -->
+  <section id="benefits" class="section-dark section-navy">
+    <div class="container two-columns">
+      <div>
+        <div class="eyebrow">Why Ideal Prepaid</div>
+        <h2>Built for <span class="text-orange">Property Owners</span></h2>
+        <ul class="benefit-list">
+          <li>✓ No Outstanding Debts</li><li>✓ No Collection Hassles</li>
+          <li>✓ No Credit Problems</li><li>✓ No Administration Burden</li>
+          <li>✓ Auto Arrears Collection</li><li>✓ Continuous Support</li>
+          <li>✓ Risk & Hassle Free</li><li>✓ Easy Management</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Get Started Today →</a>
+      </div>
+      <div class="rating-card">
+        <div class="rating-logo">ideal<span class="text-orange">prepaid</span></div>
+        <div class="rating-badge">Trusted Partner</div>
+        <div class="rating-score">9.3<span>/10</span></div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-source">hellopeter TRUSTINDEX RATING</div>
+        <p class="rating-quote">“SA's leading sub-metering solution provider — reliable and efficient.”</p>
+        <div class="rating-foot">✅ 1000+ Verified Installations</div>
+      </div>
+    </div>
+    <div class="free-offer"><span>⚡</span><div><strong>Free Meter for Qualifying Installations</strong><small>Limited offer — enquire now</small></div><a href="#contact" class="btn-outline-small">Claim →</a></div>
+  </section>
+
+  <!-- Meter Types (Light with Parallax) -->
+  <section id="services" class="section-light with-parallax">
+    <div class="parallax-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Our Products</div>
+        <h2>Meter <span class="text-orange">Types</span></h2>
+        <p class="section-subhead">Smart prepaid solutions for every utility and property size.</p>
+      </div>
+      <div class="meters-grid">
+        <div class="meter-card-type"><div class="meter-icon">⚡</div><h3>Electricity Meters</h3><p>Prepaid metering with real-time monitoring. STS certified, compatible with analogue & smart systems.</p><div class="meter-tags"><span>Split-Phase</span><span>3-Phase</span><span>IoT Ready</span></div></div>
+        <div class="meter-card-type"><div class="meter-icon">💧</div><h3>Water Sub-Meters</h3><p>Accurate water submetering for apartments, estates & commercial. Eliminate disputes and recover costs.</p><div class="meter-tags"><span>Pulse Output</span><span>Tamper Alert</span><span>SABS Approved</span></div></div>
+        <div class="meter-card-type"><div class="meter-icon">🔥</div><h3>Gas Meters</h3><p>Certified prepaid gas metering solutions, automated cutoff for safety and remote management.</p><div class="meter-tags"><span>SANS Certified</span><span>IoT Ready</span><span>Remote Shutoff</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Plans (Dark) -->
+  <section id="plans" class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Pricing</div>
+        <h2>Our <span class="text-orange">Plans</span></h2>
+        <p class="section-subhead">Transparent, competitive pricing. No hidden fees.</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card"><h3>Basic</h3><div class="plan-price"><strong>R199</strong> <span>per meter</span></div><div class="plan-vat">inc VAT</div><ul><li>✓ Single-phase electricity</li><li>✓ Standard installation</li><li>✓ Nationwide recharge</li><li>✓ Email support</li></ul><a href="#contact" class="btn-outline">Enquire Now</a></div>
+        <div class="plan-card featured"><div class="popular-tag">Most Popular</div><h3>Pro</h3><div class="plan-price"><strong>Custom Quote</strong></div><ul><li>✓ Electricity + Water + Gas</li><li>✓ Full turnkey installation</li><li>✓ 24/7 phone support</li><li>✓ Arrears management</li><li>✓ Real-time monitoring</li></ul><a href="#contact" class="btn-primary">Get a Quote →</a></div>
+        <div class="plan-card"><h3>Enterprise</h3><div class="plan-price"><strong>Volume Pricing</strong></div><ul><li>✓ 50+ units</li><li>✓ Dedicated account manager</li><li>✓ Custom reporting & API</li><li>✓ Priority installation</li></ul><a href="#contact" class="btn-outline">Contact Sales</a></div>
+      </div>
+      <p class="plans-note">* Best Price & Service Guaranteed. <a href="#">Check Facebook for specials →</a></p>
+    </div>
+  </section>
+
+  <!-- Who Uses (Light with Parallax) -->
+  <section id="clients" class="section-light with-parallax">
+    <div class="parallax-bg" data-speed="0.3"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Our Clients</div>
+        <h2>Who Uses <span class="text-orange">Our Services</span></h2>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="install">Install In</button>
+        <button class="tab-btn" data-tab="users">Who Uses</button>
+      </div>
+      <div id="install" class="tab-panel active">
+        <div class="client-grid"><div class="client-item">🏠 Houses & Apartments</div><div class="client-item">🏭 Stores & Factories</div><div class="client-item">🏢 Commercial Units</div><div class="client-item">🏭 Industrial Units</div><div class="client-item">🌿 Cottages</div><div class="client-item">🏖️ Vacation Rentals</div></div>
+      </div>
+      <div id="users" class="tab-panel">
+        <div class="client-grid"><div class="client-item">🔑 Landlords</div><div class="client-item">🏗️ Body Corporates</div><div class="client-item">🏛️ Municipalities</div><div class="client-item">📋 Property Managers</div><div class="client-item">🏘️ Condominiums</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recharge Methods (Dark) -->
+  <section id="recharge" class="section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Payment Options</div>
+        <h2>Recharge <span class="text-orange">Anywhere</span></h2>
+        <p class="section-subhead">Multiple convenient methods — online and at thousands of retail outlets.</p>
+      </div>
+      <div class="recharge-grid">
+        <div><h3>💻 Online & App</h3><div class="recharge-list"><div class="recharge-item">🏦 Direct Deposit / EFT</div><div class="recharge-item">💳 Credit Card (Visa/Mastercard)</div><div class="recharge-item">📱 SnapScan & Zapper</div><div class="recharge-item">🔐 FlexiPin Voucher</div></div></div>
+        <div><h3>🏪 Retail Outlets</h3><div class="outlet-list"><span>Shell</span><span>Caltex</span><span>Pick 'n Pay</span><span>BP</span><span>Checkers</span><span>Sasol</span></div><div class="security-badge">🔒 PCI Compliant &nbsp;|&nbsp; ⚡ Instant Recharge</div></div>
+        <div class="support-card"><div class="support-icon">📞</div><h3>Need to recharge urgently?</h3><p>Call our support line — available till 10pm daily.</p><a href="tel:0861143325" class="btn-primary">086 11 43325</a><small>24/7 automated top-up</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contractors Section (Light with Parallax) -->
+  <section id="contractors" class="section-light with-parallax">
+    <div class="parallax-bg" data-speed="0.4"></div>
+    <div class="container two-columns">
+      <div>
+        <div class="eyebrow">For Contractors</div>
+        <h2>Partner with <span class="text-orange">Ideal Prepaid</span></h2>
+        <ul class="contractor-list">
+          <li>🔧 Best meters for your next project</li>
+          <li>💰 Earn Additional Income</li>
+          <li>🤝 Build Life Long Clients</li>
+          <li>✅ Become a Registered Installer</li>
+          <li>📦 Become a Distributor</li>
+        </ul>
+        <a href="#contact" class="btn-primary">Become a Partner →</a>
+      </div>
+      <div class="contractor-card">
+        <div class="contractor-icon">⚡</div>
+        <h3>Join Our Network</h3>
+        <p>Thousands of installations managed. Access to training, support and exclusive pricing.</p>
+        <a href="#contact" class="btn-outline">Apply Now →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EV Charging CTA (Dark) -->
+  <section class="section-dark ev-section">
+    <div class="container two-columns">
+      <div><div class="eyebrow">Future-ready</div><h2>Electric Vehicle <span class="text-orange">Charging Meters</span></h2><p>Smart EV metering for residential complexes, parking facilities & commercial properties. Prepaid charging, remote management.</p><a href="#contact" class="btn-primary">Enquire About EV →</a></div>
+      <div class="ev-card"><h3>Prepaid EV Charging</h3><ul><li>✓ Real-time usage tracking</li><li>✓ RFID & App based</li><li>✓ Automated billing</li></ul></div>
+    </div>
+  </section>
+
+  <!-- Contact (Light) -->
+  <section id="contact" class="section-light">
+    <div class="container contact-grid">
+      <div>
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Contact <span class="text-orange">Us</span></h2>
+        <p class="section-subhead">Ready to go prepaid? We'll call or email you back.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <strong>Call Us</strong><br>
+            <a href="tel:0861143325">086 11 43325</a><br>
+            <small>Available till 10pm daily</small>
+          </div>
+          <div class="contact-item">
+            <strong>Email Us</strong><br>
+            <a href="mailto:info@idealprepaid.co.za">info@idealprepaid.co.za</a><br>
+            <small>We'll respond within 24h</small>
+          </div>
+          <div class="contact-item">
+            <strong>Head Office</strong><br>
+            Johannesberg, South Africa<br>
+            <small>Nationwide Installations</small>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Request a Callback</h3>
+        <form id="callbackForm">
+          <div class="input-row"><input type="text" id="name" placeholder="Full Name *" required><input type="email" id="email" placeholder="Email Address *" required></div>
+          <input type="tel" id="phone" placeholder="Phone Number">
+          <textarea id="message" rows="4" placeholder="Tell us about your metering requirements... *" required></textarea>
+          <button type="submit" class="btn-primary form-submit">Send Request →</button>
+          <div id="formFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div><div class="footer-logo">ideal<span class="text-orange">prepaid</span></div><p>Africa's Leading Prepaid Meter Provider</p></div>
+      <div><h4>Quick Links</h4><a href="#how-it-works">How It Works</a><a href="#services">Meters</a><a href="#plans">Pricing</a><a href="#clients">Clients</a></div>
+      <div><h4>Company</h4><a href="#contact">Contact</a><a href="#">Facebook Specials</a><a href="#">Become Installer</a><a href="#">Distributors</a></div>
+      <div><h4>Support</h4><div>086 11 43325</div><div>info@idealprepaid.co.za</div><div>Mon-Fri: 8am - 8pm</div><div>Sat: 9am - 5pm</div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Ideal Prepaid. All rights reserved. Nationwide Sub-Metering · South Africa</p><p>No outstanding debts · No collection hassles</p></div>
+  </footer>
+
+
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="index.js"></script>
+</body>
+</html>
